@@ -8,6 +8,6 @@ int main(int argc, char **argv)
 
     askname(first, last);
 
-    printf("Hi, how are you, %s %s!\n", first, last);
+    printf("Hi, i love you, %s %s!\n", first, last);
     return 0;
 }
